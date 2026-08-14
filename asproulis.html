@@ -1,43 +1,300 @@
 <html>
- <head>
-   <title>
-     asproulis
-    </title>
- <meta name="google-site-verification" content="KcoR4IWgfJFNy61ImRWZsl6Q25RkG_3_r991H0fSdqA" />
+<head>
+    <meta charset="UTF-8">
+    
+    <title>asproulis</title>
+    <!-- Εικονίδια Font Awesome για το footer -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f7f5f0;
+            color: #222;
+            padding: 30px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        /* Κεντρικός Τίτλος */
+        .main-title {
+            
+	    color:#000000;
+            font-size: 36px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+            
+        }
+
+        /* Πλέγμα 2 στηλών */
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        /* Στυλ για τις Κάρτες */
+        .card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .card-header-title {
+            color:#000000;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .card-body-content {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .text-section {
+            flex: 1;
+            font-size: 14.5px;
+            line-height: 1.5;
+            color: #333;
+        }
+
+        .img-section img {
+            border-radius: 8px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Κουμπί Scratch */
+        .btn-scratch {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: #fff;
+            border: 2px solid #0d4b53;
+            color: #0d4b53;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 13px;
+            text-decoration: none;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            margin-top: 10px;
+            transition: all 0.2s;
+        }
+
+        .btn-scratch:hover {
+            background: #0d4b53;
+            color: #fff;
+        }
+
+        .sub-link {
+            display: inline-block;
+            margin-top: 8px;
+            color: #0d4b53;
+            font-size: 14px;
+            text-decoration: underline;
+        }
+
+        /* YouTube Media Row */
+        .media-row {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-top: 10px;
+            flex-wrap: wrap;
+        }
+
+        .media-thumb {
+            width: 80px;
+            height: 55px;
+            border-radius: 6px;
+            object-fit: cover;
+        }
+
+        .btn-subscribe {
+            background: #cc0000;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 14px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            box-shadow: 0 3px 6px rgba(204, 0, 0, 0.3);
+        }
+
+        /* Footer */
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5px;
+            font-size: 14px;
+            color: #333;
+            border-top: 1px solid #e0ded8;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-icons a {
+            color: #0d4b53;
+            font-size: 18px;
+            text-decoration: none;
+        }
+
+        /* Responsive για κινητά */
+        @media (max-width: 850px) {
+            .grid-layout {
+                grid-template-columns: 1fr;
+            }
+            .card-body-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+<meta name="google-site-verification" content="KcoR4IWgfJFNy61ImRWZsl6Q25RkG_3_r991H0fSdqA" />
+
 </head>
 <body>
-<B><U>  
-<div  
-style="text-align: center;">
-  <h1 style="font-size: 70px;">  asproulis  </h1>
-</div> <br>
 
-<p><h1>Ο Asproulis είναι Playmobil. Ο καλύτερός του φίλος είναι ο Batman.
-<p> Επίσης, έχει φτιάξει τα δικά του απίστευτα παιχνίδια. Έχουν πολύ πλάκα και είναι διασκεδαστικά. Επίσης, υπάρχει μεγάλη ποικιλία.</p>
-<p> Έχει φτιάξει καταπληκτικά βίντεο στο YouTube. Έχουν σχέση με μπάλα, skill moves, gaming, με ζώα και κάποια εκπαιδευτικά βίντεο! 
- Έχουν πολύ ενδιαφέρον και πλάκα. Επίσης υπάρχουν και shorts. Αν σας άρεσαν τα βίντεο κάντε subscribe!!     </h1>   </p>
-<h1>
-    <a href="https://www.youtube.com/channel/UCVk_-GPG7-doI57j7qNXPyw" target="_blank">
-        Asproulis YouTube
-    </a>
-<br>
-<a  href="https://asproulis10.github.io/asproulis/">
-    asproulis games
+<div class="container"
+    style="text-align: center;">
+ <h1 style="font-size: 70px;"><b><u>asproulis</h1></b></u>
+<img src="asproulis.jpg" alt="Περιγραφή εικόνας" width="300" height="300">
+
+    <div class="grid-layout">
+        <!-- Αριστερή Στήλη -->
+        <div style="display: flex; flex-direction: column; gap: 25px;">
+            
+            <!-- Κάρτα 1: Ποιος είναι ο Asproulis -->
+            <div class="card">
+                <div class="card-body-content">
+                    <div class="text-section">
+                        <div class="card-header-title">Asproulis και Βatman.</div>
+                        <p>Ο Asproulis είναι Playmobil. Ο καλύτερός του φίλος είναι ο Batman.</p>
+                    </div>
+                    <div class="img-section">
+                        <!-- Βάλε εδώ το URL της φωτογραφίας του Batman/Asproulis -->
+                        <img src="batmanasproulis.jpg" alt="Asproulis and Batman" width="170" height="150">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Κάρτα 2: Τα Παιχνίδια μου -->
+            <div class="card">
+                <div class="card-body-content">
+                    <div class="text-section">
+                        <div class="card-header-title">ΤΑ ΠΑΙΧΝΙΔΙΑ ΜΟΥ</div>
+                        <p>Έχει φτιάξει τα δικά του απίστευτα παιχνίδια. Έχουν πολύ πλάκα και είναι διασκεδαστικά. Επίσης, υπάρχει μεγάλη ποικιλία.</p>
+                        <br>
+                       
+                        <br>
+			<h1>
+                        <a  href="https://asproulis10.github.io/asproulis/">
+   				 asproulis games
+			<a href="https://scratch.mit.edu/users/asproulis/" class="btn-scratch">
+                            <span>🐱</span> asproulis SCRATCH 
+                        </a>
 </a>
-</h1>
-<h1>
-    <a href="https://scratch.mit.edu/users/asproulis/" target="_blank">
-        Asproulis Scratch
+                        </h1>
+                     
+                    </div>
+                    <div class="img-section">
+                  
+                        <a href="https://scratch.mit.edu/projects/247905488/fullscreen/" > <h1>     PACMAN </h1>
+				<img src="PACKMAN.png " alt=" PACMAN " width="160" height="120">
+			</a>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Δεξιά Στήλη -->
+        <div style="display: flex; flex-direction: column; gap: 25px;">
+            
+            <!-- Κάρτα 3: YouTube Κανάλι -->
+            <div class="card">
+                <div class="card-header-title">ΤΟ YOUTUBE ΚΑΝΑΛΙ ΜΟΥ</div>
+                <div class="text-section">
+                    <h2> <a href="https://www.youtube.com/channel/UCVk_-GPG7-doI57j7qNXPyw" target="_blank">
+        asproulis YouTube</h2>
     </a>
-</h1>
-<div style="display: flex; gap: 20px;">
-<img src="asproulis.jpg" alt="Περιγραφή εικόνας" width="300" height="500">
-<a href="https://www.youtube.com/watch?v=idtsjOvKUBY"> <h3> indika xoiridia </h3>
-<img src="asp-bat-indika xoiridia.jpg" alt="indika xoiridia"  width="400" height="400" >
-</a> 
-<a href="https://scratch.mit.edu/projects/247905488/fullscreen/" > <h1>     PACMAN </h1>
-<img src="PACKMAN.png " alt=" PACMAN " width="400" height="400">
-</a>
+
+		<p>Έχει φτιάξει καταπληκτικά βίντεο στο YouTube. Έχουν σχέση με μπάλα, skill moves, gaming, με ζώα και κάποια εκπαιδευτικά βίντεο! Έχουν πολύ ενδιαφέρον και πλάκα. Επίσης υπάρχουν και shorts. Αν σας άρεσαν τα βίντεο κάντε subscribe!</p>
+                </div>
+                <div class="media-row">
+                     <a href="https://www.youtube.com/watch?v=8mR3qLH8sjs" >
+			<img src="fifa 2026 13-8-2026.png" class="media-thumb" alt="Football">
+                   </a>
+         <a href="https://www.youtube.com/watch?v=WsjgXbdT6s8" >  			
+             <img src="best fortnite.webp" class="media-thumb" alt="Gaming">
+                   </a>
+                  
+		 <a href="https://www.youtube.com/channel/UCVk_-GPG7-doI57j7qNXPyw" class="btn-subscribe">
+                       
+ 			<i class="fa-brands fa-youtube"></i> SUBSCRIBE
+   			                         
+          
+ 			</a>
+                </div>
+            </div>
+
+            <!-- Κάρτα 4: Τα Ζωάκια μου -->
+            <div class="card">
+                <div class="card-body-content">
+                    <div class="text-section">
+                        <div class="card-header-title">ΤΑ ΖΩΑΚΙΑ ΜΟΥ</div>
+                        <p>Ινδικά χοιρίδια</p>
+                    </div>
+                    <div class="asp-bat-indika xoiridia.jpg">
+                        <!-- Βάλε εδώ τη φωτογραφία με τα ινδικά χοιρίδια -->
+                        <a href="https://www.youtube.com/watch?v=idtsjOvKUBY"> <h3> indika xoiridia </h3>
+			<img src="asp-bat-indika xoiridia.jpg" alt="indika xoiridia"  width="200" height="160" >
+			</a> 
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+  
+    </div>
 </div>
+
 </body>
 </html>
